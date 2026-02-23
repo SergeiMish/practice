@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Доступ запрещён</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; margin-top: 50px; }
+        h1 { color: #d9534f; }
+        a { color: #007bff; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <h1>🚫 Доступ запрещён</h1>
+    <p><strong>У вас нет прав</strong> для просмотра этой страницы.</p>
+    <p>Роль: <span th:text="${#authentication?.authorities}">[роль]</span></p>
+    <a href="/user">← Вернуться на главную</a>
+</body>
+</html>
